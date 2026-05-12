@@ -37,7 +37,7 @@ Server **builds** the transaction. You **sign and broadcast** it. The service ne
 
 ### 1. Get an API key
 
-The hosted endpoint is in private beta. Request access at [narrative-sniper.vercel.app](https://narrative-sniper.vercel.app).
+The hosted endpoint is in private beta. Request access at [https://narrativesniper.online](https://narrativesniper.online).
 
 ### 2a. Use the Skill (agents)
 
