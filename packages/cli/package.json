@@ -1,0 +1,41 @@
+{
+  "name": "@narrative-sniper/cli",
+  "version": "0.1.0",
+  "description": "CLI for narrative-sniper — AI-powered token launchpad on Solana",
+  "main": "dist/index.js",
+  "bin": {
+    "narrative-sniper": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "solana",
+    "pump.fun",
+    "memecoin",
+    "cli",
+    "narrative-sniper"
+  ],
+  "homepage": "https://github.com/narrative-sniper/narrative-sniper",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narrative-sniper/narrative-sniper.git",
+    "directory": "packages/cli"
+  },
+  "bugs": "https://github.com/narrative-sniper/narrative-sniper/issues",
+  "dependencies": {
+    "@narrative-sniper/sdk": "0.1.0",
+    "@solana/web3.js": "^1.98.2",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "license": "Apache-2.0"
+}

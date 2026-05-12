@@ -1,0 +1,37 @@
+{
+  "name": "@narrative-sniper/sdk",
+  "version": "0.1.0",
+  "description": "SDK for the narrative-sniper API — AI-powered token launchpad on Solana. Private keys stay client-side.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "solana",
+    "pump.fun",
+    "memecoin",
+    "ai-agents",
+    "narrative-sniper"
+  ],
+  "homepage": "https://github.com/narrative-sniper/narrative-sniper",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/narrative-sniper/narrative-sniper.git",
+    "directory": "packages/sdk"
+  },
+  "bugs": "https://github.com/narrative-sniper/narrative-sniper/issues",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "license": "Apache-2.0"
+}
